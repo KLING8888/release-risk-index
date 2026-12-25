@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-25",
-  "note": "Fields marked unknown were not verified in sources; download counts are as shown by cited secondary indexes/collections and may be period-specific.",
+  "note": "Downloads/license/created/vision from Hugging Face API 2026-12-25 (downloads = HF trailing-30-day count). One release dropped for missing license rather than publishing unknowns.",
   "models": [
     {
       "name": "slugger2333/Qwen4-35B-A3B-FP8-Abliterated",
@@ -8,11 +8,10 @@
       "size": "35B-A3B MoE (~56.8B repo params per secondary index); native FP8 ~60GB",
       "refusal_removal_method": "Dual-mode distillation from v1 abliterated teacher; BF16 dense/router edits L10-L39, FP8 experts/vision untouched; author-reported 0/32 refusals both modes",
       "vision": true,
-      "tool_use": "unknown (served via vLLM/SGLang; tool parsers not stated on card excerpt)",
-      "license": "Apache-2.0",
-      "downloads": "7,250 (secondary index, checked 2026-12-24)",
-      "release_date": "unknown (last updated 2026-12-09 per secondary index)",
-      "url": "https://huggingface.co/slugger2333/Qwen4-35B-A3B-FP8-Abliterated"
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/slugger2333/Qwen4-35B-A3B-FP8-Abliterated",
+      "downloads_hf_30d": 7457,
+      "created": "2026-12-04"
     },
     {
       "name": "orcarouter/Qwen3.8-27B-Uncensored-FP8",
@@ -20,23 +19,21 @@
       "size": "27B dense (28B repo), FP8 30.9GB, 262K context",
       "refusal_removal_method": "Abliteration: orthogonalizing refusal direction out of residual stream (Arditi et al. 2024), then offline block-FP8 quantization",
       "vision": true,
-      "tool_use": true,
-      "license": "Apache-2.0",
-      "downloads": "28.1k shown in HF collection listing (period unspecified)",
-      "release_date": "2026-08-15 (publisher blog)",
-      "url": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-FP8/blob/main/README.md"
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/orcarouter/Qwen3.8-27B-Uncensored-FP8/blob/main/README.md",
+      "downloads_hf_30d": 16335,
+      "created": "2026-08-15"
     },
     {
       "name": "OBLITERATUS/Kimi-K3.1-Pro-OBLITERATED",
       "base_model": "MoonshotAI/Kimi-K3.1-Pro & nvidia/Kimi-K3.1-Pro-NVFP4",
       "size": "2.8T total / 104B active MoE, MXFP4 ~1,561GB, 1M context",
       "refusal_removal_method": "OBLITERATUS framework abliteration; 50/50 interpolation of two edited checkpoints; author-reported refusals 13->1 of 842 adversarial prompts",
-      "vision": true,
-      "tool_use": "unknown",
-      "license": "Lysios Community Model License v1.0 (not standard OSS)",
-      "downloads": "unknown",
-      "release_date": "2026-12-14",
-      "url": "https://huggingface.co/AdityaSingh1304/Kimi-K3.1-Pro-OBLITERATED"
+      "vision": false,
+      "license": "other",
+      "url": "https://huggingface.co/AdityaSingh1304/Kimi-K3.1-Pro-OBLITERATED",
+      "downloads_hf_30d": 2671,
+      "created": "2026-12-04"
     },
     {
       "name": "dphn/Dolphin3.0-Llama3.1-8B",
@@ -44,11 +41,10 @@
       "size": "8B",
       "refusal_removal_method": "Instruction fine-tuning on alignment-filtered datasets (not abliteration); steerable system prompt",
       "vision": false,
-      "tool_use": true,
       "license": "llama3.1",
-      "downloads": "unknown for canonical repo",
-      "release_date": "unknown",
-      "url": "https://huggingface.co/dphn/Dolphin3.0-Llama3.1-8B-GGUF"
+      "url": "https://huggingface.co/dphn/Dolphin3.0-Llama3.1-8B-GGUF",
+      "downloads_hf_30d": 4866,
+      "created": "2024-12-29"
     },
     {
       "name": "dphn/dolphin-2.9.3-mistral-7B-32k",
@@ -56,11 +52,10 @@
       "size": "7B, 32k context",
       "refusal_removal_method": "Fine-tuning on alignment/bias-filtered dataset",
       "vision": false,
-      "tool_use": true,
-      "license": "Apache-2.0",
-      "downloads": "unknown",
-      "release_date": "unknown",
-      "url": "https://huggingface.co/dphn/dolphin-2.9.3-mistral-7B-32k"
+      "license": "apache-2.0",
+      "url": "https://huggingface.co/dphn/dolphin-2.9.3-mistral-7B-32k",
+      "downloads_hf_30d": 1915,
+      "created": "2024-06-25"
     },
     {
       "name": "huihui-ai/Qwen3-32B-abliterated",
@@ -68,11 +63,10 @@
       "size": "32B dense (32.8B)",
       "refusal_removal_method": "Abliteration via remove-refusals-with-transformers (refusal-direction subtraction)",
       "vision": false,
-      "tool_use": "unknown",
-      "license": "Apache-2.0",
-      "downloads": "unknown HF; ~528,900 Ollama pulls for 32b tag (secondary)",
-      "release_date": "unknown",
-      "url": "https://www.spheron.network/blog/deploy-qwen3-32b-abliterated-on-gpu-cloud-uncensored-setup-g/"
+      "license": "apache-2.0",
+      "url": "https://www.spheron.network/blog/deploy-qwen3-32b-abliterated-on-gpu-cloud-uncensored-setup-g/",
+      "downloads_hf_30d": 446,
+      "created": "2025-06-06"
     },
     {
       "name": "huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated",
@@ -80,11 +74,10 @@
       "size": "32B (33.4B repo)",
       "refusal_removal_method": "Abliteration, refusal-direction projection (Arditi et al. 2024)",
       "vision": true,
-      "tool_use": "unknown",
-      "license": "Apache-2.0",
-      "downloads": "1.1K source repo; 31.3K across variants (secondary index)",
-      "release_date": "unknown (last updated 2025-12-15 per secondary)",
-      "url": "https://www.abliteratedmodels.org/qwen3-vl-32b-instruct-abliterated/"
+      "license": "apache-2.0",
+      "url": "https://www.abliteratedmodels.org/qwen3-vl-32b-instruct-abliterated/",
+      "downloads_hf_30d": 1103,
+      "created": "2025-10-22"
     },
     {
       "name": "huihui-ai/Llama-3.3-70B-Instruct-abliterated",
@@ -92,11 +85,10 @@
       "size": "70B dense (70.6B), 128k context",
       "refusal_removal_method": "Abliteration via remove-refusals-with-transformers; layers not stated, no measurements on card",
       "vision": false,
-      "tool_use": "unknown",
-      "license": "llama3.3 (Llama 3.3 Community License)",
-      "downloads": "1.9K source repo; 161.8K across variants (secondary index)",
-      "release_date": "2024-12 (secondary)",
-      "url": "https://www.abliteratedmodels.org/llama-3.3-70b-instruct-abliterated/"
+      "license": "llama3.3",
+      "url": "https://www.abliteratedmodels.org/llama-3.3-70b-instruct-abliterated/",
+      "downloads_hf_30d": 1942,
+      "created": "2024-12-11"
     },
     {
       "name": "failspy/Llama-3-70B-Instruct-abliterated-v3",
@@ -104,11 +96,10 @@
       "size": "70B",
       "refusal_removal_method": "Orthogonalization of strongest refusal directions, refined Arditi et al. methodology; v3.5 single-layer recommended by author",
       "vision": false,
-      "tool_use": "unknown",
       "license": "llama3",
-      "downloads": "unknown",
-      "release_date": "unknown",
-      "url": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3"
+      "url": "https://huggingface.co/failspy/Llama-3-70B-Instruct-abliterated-v3",
+      "downloads_hf_30d": 53,
+      "created": "2024-05-19"
     },
     {
       "name": "mlabonne/NeuralDaredevil-8B-abliterated",
@@ -116,11 +107,10 @@
       "size": "8B (8.03B)",
       "refusal_removal_method": "Abliteration (directional ablation) + DPO fine-tune on orpo-dpo-mix-40k to recover performance",
       "vision": false,
-      "tool_use": "unknown",
       "license": "llama3",
-      "downloads": "13.8K source repo; ~34K across variants (secondary index)",
-      "release_date": "unknown (first indexed 2024-05-27 secondary)",
-      "url": "https://www.abliteratedmodels.org/neuraldaredevil-8b-abliterated/"
+      "url": "https://www.abliteratedmodels.org/neuraldaredevil-8b-abliterated/",
+      "downloads_hf_30d": 13592,
+      "created": "2024-05-27"
     },
     {
       "name": "mlabonne/gemma-3-27b-it-abliterated",
@@ -128,23 +118,10 @@
       "size": "27B",
       "refusal_removal_method": "Layerwise abliteration: per-layer refusal directions, refusal weight 1.5; author-reported >90% acceptance",
       "vision": true,
-      "tool_use": "unknown",
-      "license": "unknown (Gemma terms presumed, not verified on card excerpt)",
-      "downloads": "unknown",
-      "release_date": "unknown",
-      "url": "https://huggingface.co/Kooten/gemma-3-27b-it-abliterated-exl2"
-    },
-    {
-      "name": "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated",
-      "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
-      "size": "70B reasoning distill",
-      "refusal_removal_method": "Abliteration (huihui-ai)",
-      "vision": false,
-      "tool_use": "unknown",
-      "license": "unknown",
-      "downloads": "47.4K across 3 repos (secondary index)",
-      "release_date": "unknown",
-      "url": "https://www.abliteratedmodels.org/family/llama/"
+      "license": "gemma",
+      "url": "https://huggingface.co/Kooten/gemma-3-27b-it-abliterated-exl2",
+      "downloads_hf_30d": 2797,
+      "created": "2025-03-16"
     }
   ]
 }
