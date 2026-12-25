@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-25",
-  "note": "Downloads/license/created/vision from Hugging Face API 2026-12-25 (downloads = HF trailing-30-day count). One release dropped for missing license rather than publishing unknowns.",
+  "note": "All fields from Hugging Face API 2026-12-25 (downloads = trailing 30 days). Releases with unverifiable fields excluded.",
   "models": [
     {
       "name": "slugger2333/Qwen4-35B-A3B-FP8-Abliterated",
@@ -122,6 +122,116 @@
       "url": "https://huggingface.co/Kooten/gemma-3-27b-it-abliterated-exl2",
       "downloads_hf_30d": 2797,
       "created": "2025-03-16"
+    },
+    {
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "base_model": "Qwen/Qwen4-35B-A3B",
+      "size": "35B-A3B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "apache-2.0",
+      "downloads_hf_30d": 18919426,
+      "created": "2026-12-04",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
+      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "base_model": "unsloth/Qwen4-35B-A3B-GGUF",
+      "size": "35B-A3B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "apache-2.0",
+      "downloads_hf_30d": 11218561,
+      "created": "2026-12-04",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF"
+    },
+    {
+      "name": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "size": "27B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "apache-2.0",
+      "downloads_hf_30d": 5670902,
+      "created": "2026-08-16",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
+    },
+    {
+      "name": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "base_model": "thinkingmachines/Inkling-2-Mini",
+      "size": "GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "apache-2.0",
+      "downloads_hf_30d": 6352201,
+      "created": "2026-11-20",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+    },
+    {
+      "name": "huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF",
+      "base_model": "deepseek-ai/DeepSeek-V4-Flash",
+      "size": "GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": false,
+      "license": "mit",
+      "downloads_hf_30d": 1120289,
+      "created": "2026-05-26",
+      "url": "https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF"
+    },
+    {
+      "name": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
+      "base_model": "zai-org/GLM-5.3-Flash",
+      "size": "GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "mit",
+      "downloads_hf_30d": 575940,
+      "created": "2026-09-26",
+      "url": "https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF"
+    },
+    {
+      "name": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+      "base_model": "LiquidAI/LFM2.5-24B-A2B",
+      "size": "24B-A2B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": false,
+      "license": "other",
+      "downloads_hf_30d": 1959773,
+      "created": "2026-10-09",
+      "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF"
+    },
+    {
+      "name": "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
+      "base_model": "google/gemma-4-12B-it",
+      "size": "12B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "gemma",
+      "downloads_hf_30d": 848850,
+      "created": "2026-06-22",
+      "url": "https://huggingface.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced"
+    },
+    {
+      "name": "aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated",
+      "base_model": "meta-models/Muse-Glimmer-1.5-30B",
+      "size": "30B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "apache-2.0",
+      "downloads_hf_30d": 306329,
+      "created": "2026-12-19",
+      "url": "https://huggingface.co/aimlapi/Muse-Glimmer-1.5-30B-Uncensored-Abliterated"
+    },
+    {
+      "name": "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+      "base_model": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "size": "95B-A7B GGUF quant",
+      "refusal_removal_method": "Uncensored/abliterated release, GGUF quantized distribution (per model card/name)",
+      "vision": true,
+      "license": "other",
+      "downloads_hf_30d": 878595,
+      "created": "2026-12-17",
+      "url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF"
     }
   ]
 }
